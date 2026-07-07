@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Resources | CodeCareer</title>
+
+    <link rel="stylesheet" href="css/resources.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/darkmode.css">
+</head>
+
+<body>
+
+<!-- ==========================
+            NAVBAR
+========================== -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<a href="index.html">
+
+<img src="assets/images/codecareerlogo.png" alt="CodeCareer">
+
+</a>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="internships.html">Internships</a></li>
+
+<li><a href="resources.html" class="active">Resources</a></li>
+
+<li><a href="guidance.html">Career Guidance</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<a href="login.html" class="login-btn">
+
+Login
+
+</a>
+
+</nav>
+
+</header>
+
+<!-- ==========================
+            HERO
+========================== -->
+
+<section class="hero reveal">
+
+<div class="hero-content">
+
+<h1>
+
+Learning Resources
+
+</h1>
+
+<p>
+
+Master industry-ready skills using carefully curated
+learning resources from trusted platforms.
+
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Java, HTML, SQL, DSA...">
+
+<button id="searchBtn">
+
+Search
+
+</button>
+
+</div>
+
+</div>
+
+</section><div class="resource-count">
+
+    Showing <span id="resourceCounter">8</span> Resources
+
+</div>
+
+
+
+<!-- ==========================
+        CATEGORY FILTERS
+========================== -->
+
+<section class="filters reveal">
+
+<div class="filter-container">
+
+<button class="filter-btn active" data-filter="all">
+
+All
+
+</button>
+
+<button class="filter-btn" data-filter="java">
+
+Java
+
+</button>
+
+<button class="filter-btn" data-filter="web">
+
+HTML & CSS
+
+</button>
+
+<button class="filter-btn" data-filter="javascript">
+
+JavaScript
+
+</button>
+
+<button class="filter-btn" data-filter="spring">
+
+Spring Boot
+
+</button>
+
+<button class="filter-btn" data-filter="sql">
+
+SQL
+
+</button>
+
+<button class="filter-btn" data-filter="dsa">
+
+DSA
+
+</button>
+
+<button class="filter-btn" data-filter="cpp">
+
+C++
+
+</button>
+
+<button class="filter-btn" data-filter="git">
+
+Git & GitHub
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================
+        RESOURCES
+========================== -->
+
+<section class="resources reveal">
+
+<h2>
+
+Featured Learning Resources
+
+</h2>
+
+<div class="resource-grid">
+
+<!-- JAVA -->
+
+<div class="resource-card" data-category="java">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+alt="Java">
+
+<span class="badge beginner">
+
+Beginner
+
+</span>
+
+<h3>
+
+Java Programming
+
+</h3>
+
+<p>
+
+Master Core Java, OOP,
+Collections,
+Exception Handling
+and Multithreading.
+
+</p>
+
+<a
+href="https://dev.java/learn/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- HTML -->
+
+<div class="resource-card" data-category="web">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+alt="HTML">
+
+<span class="badge beginner">
+
+Beginner
+
+</span>
+
+<h3>
+
+HTML
+
+</h3>
+
+<p>
+
+Learn semantic HTML,
+forms,
+multimedia,
+and responsive layouts.
+
+</p>
+
+<a
+href="https://developer.mozilla.org/en-US/docs/Learn/HTML"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- CSS -->
+
+<div class="resource-card" data-category="web">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+alt="CSS">
+
+<span class="badge beginner">
+
+Beginner
+
+</span>
+
+<h3>
+
+CSS
+
+</h3>
+
+<p>
+
+Flexbox,
+Grid,
+Animations,
+Responsive Design
+and Modern UI.
+
+</p>
+
+<a
+href="https://developer.mozilla.org/en-US/docs/Learn/CSS"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<div id="noResults" class="no-results">
+
+    🔍 No learning resources found.
+
+    <br><br>
+
+    Try searching for
+
+    <strong>
+
+    Java, HTML, CSS, SQL or JavaScript
+
+    </strong>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<div class="resource-card" data-category="javascript">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+alt="JavaScript">
+
+<span class="badge intermediate">
+
+Intermediate
+
+</span>
+
+<h3>
+
+JavaScript
+
+</h3>
+
+<p>
+
+DOM,
+ES6,
+Async JavaScript,
+APIs,
+Projects.
+
+</p>
+
+<a
+href="https://javascript.info/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- ==========================
+        SPRING BOOT
+========================== -->
+
+<div class="resource-card" data-category="spring">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"
+alt="Spring Boot">
+
+<span class="badge intermediate">
+
+Intermediate
+
+</span>
+
+<h3>
+
+Spring Boot
+
+</h3>
+
+<p>
+
+Build REST APIs,
+Spring MVC,
+Spring Security,
+JPA and backend applications.
+
+</p>
+
+<a
+href="https://spring.io/guides"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- SQL -->
+
+<div class="resource-card" data-category="sql">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+alt="SQL">
+
+<span class="badge beginner">
+
+Beginner
+
+</span>
+
+<h3>
+
+SQL
+
+</h3>
+
+<p>
+
+Queries,
+Joins,
+Functions,
+Normalization,
+Database Design.
+
+</p>
+
+<a
+href="https://www.w3schools.com/sql/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- DSA -->
+
+<div class="resource-card" data-category="dsa">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+alt="DSA">
+
+<span class="badge advanced">
+
+Advanced
+
+</span>
+
+<h3>
+
+Data Structures & Algorithms
+
+</h3>
+
+<p>
+
+Arrays,
+Trees,
+Graphs,
+DP,
+Competitive Programming.
+
+</p>
+
+<a
+href="https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- C++ -->
+
+<div class="resource-card" data-category="cpp">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+alt="C++">
+
+<span class="badge intermediate">
+
+Intermediate
+
+</span>
+
+<h3>
+
+C++
+
+</h3>
+
+<p>
+
+OOP,
+STL,
+Templates,
+Problem Solving
+and Competitive Coding.
+
+</p>
+
+<a
+href="https://www.learncpp.com/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- GIT -->
+
+<div class="resource-card" data-category="git">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+alt="Git">
+
+<span class="badge beginner">
+
+Beginner
+
+</span>
+
+<h3>
+
+Git & GitHub
+
+</h3>
+
+<p>
+
+Version Control,
+Repositories,
+Branches,
+Pull Requests
+and Collaboration.
+
+</p>
+
+<a
+href="https://skills.github.com/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- REACT -->
+
+<div class="resource-card" data-category="web">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+alt="React">
+
+<span class="badge intermediate">
+
+Intermediate
+
+</span>
+
+<h3>
+
+React JS
+
+</h3>
+
+<p>
+
+Components,
+Hooks,
+Routing,
+State Management
+and Projects.
+
+</p>
+
+<a
+href="https://react.dev/learn"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- PYTHON -->
+
+<div class="resource-card" data-category="python">
+
+<img
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+alt="Python">
+
+<span class="badge beginner">
+
+Beginner
+
+</span>
+
+<h3>
+
+Python
+
+</h3>
+
+<p>
+
+Python Basics,
+Functions,
+OOP,
+File Handling
+and Automation.
+
+</p>
+
+<a
+href="https://www.learnpython.org/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+<!-- INTERVIEW -->
+
+<div class="resource-card" data-category="interview">
+
+<img
+src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+alt="Interview">
+
+<span class="badge advanced">
+
+Advanced
+
+</span>
+
+<h3>
+
+Interview Preparation
+
+</h3>
+
+<p>
+
+HR Questions,
+Technical Interviews,
+Mock Interviews,
+Resume Tips
+and Placements.
+
+</p>
+
+<a
+href="https://www.interviewbit.com/"
+target="_blank">
+
+Learn Now →
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+        CALL TO ACTION
+========================== -->
+
+<section class="cta reveal">
+
+<h2>
+
+Keep Learning. Keep Building.
+
+</h2>
+
+<p>
+
+Explore curated resources, strengthen your skills,
+and prepare for internships and placements with confidence.
+
+</p>
+
+<div class="cta-buttons">
+
+<a href="internships.html" class="cta-btn">
+
+Explore Internships
+
+</a>
+
+<a href="guidance.html" class="cta-btn-secondary">
+
+Career Guidance
+
+</a>
+
+</div>
+
+</section>
+<!-- ==========================
+            FOOTER
+========================== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>CodeCareer</h2>
+
+            <p>
+
+                Empowering students with curated learning resources,
+                internships, career guidance and industry-ready skills
+                to build successful careers.
+
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="internships.html">Internships</a></li>
+
+                <li><a href="resources.html">Resources</a></li>
+
+                <li><a href="guidance.html">Career Guidance</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>📧 supportcodecareer@gmail.com</p>
+
+            <p>📞 +91 8467916255</p>
+
+            <p>📍 Lucknow, Uttar Pradesh</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 CodeCareer | All Rights Reserved
+
+    </p>
+
+</footer>
+
+<!-- ==========================
+        JAVASCRIPT
+========================== -->
+<script src="js/darkmode.js"></script>
+<script src="js/resources.js"></script>
+<script src="js/script.js"></script>
+</body>
+
+</html>

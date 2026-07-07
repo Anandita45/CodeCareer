@@ -1,0 +1,426 @@
+/* ==========================================
+            CODECAREER DARK MODE
+========================================== */
+
+/* Body */
+
+body.dark-mode{
+    background:#151515;
+    color:#F8FAFC;
+    transition:all .35s ease;
+}
+
+/* ==========================================
+                SECTIONS
+========================================== */
+
+body.dark-mode section:not(.hero):not(.api-section){
+    background:#1A1A1A;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5{
+    color:#FFFFFF;
+}
+
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode span{
+    color:#CBD5E1;
+}
+
+/* ==========================================
+                CARDS
+========================================== */
+
+body.dark-mode .card,
+body.dark-mode .feature-card,
+body.dark-mode .internship-card,
+body.dark-mode .resource-card,
+body.dark-mode .guidance-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .resume-card,
+body.dark-mode .api-card,
+body.dark-mode .contact-card{
+
+    background:#232323;
+    color:#FFFFFF;
+
+    border:1px solid #343434;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.30);
+
+    transition:.3s ease;
+}
+
+body.dark-mode .card:hover,
+body.dark-mode .feature-card:hover,
+body.dark-mode .internship-card:hover,
+body.dark-mode .resource-card:hover,
+body.dark-mode .guidance-card:hover,
+body.dark-mode .testimonial-card:hover,
+body.dark-mode .resume-card:hover,
+body.dark-mode .contact-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#14B8A6;
+
+    box-shadow:0 18px 35px rgba(20,184,166,.18);
+
+}
+
+/* ==========================================
+                BUTTONS
+========================================== */
+
+body.dark-mode button,
+body.dark-mode .primary-btn,
+body.dark-mode .secondary-btn,
+body.dark-mode .action-btn,
+body.dark-mode .apply-btn,
+body.dark-mode .explore-btn{
+
+    background:#14B8A6;
+    color:#0B1F4D;
+
+    border:none;
+
+    transition:.3s ease;
+
+    box-shadow:0 8px 20px rgba(20,184,166,.25);
+
+}
+
+body.dark-mode button:hover,
+body.dark-mode .primary-btn:hover,
+body.dark-mode .secondary-btn:hover,
+body.dark-mode .action-btn:hover,
+body.dark-mode .apply-btn:hover,
+body.dark-mode .explore-btn:hover{
+
+    background:#0B1F4D;
+    color:#FFFFFF;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 28px rgba(11,31,77,.35);
+
+}
+
+/* ==========================================
+                INPUTS
+========================================== */
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select{
+
+    background:#2B2B2B;
+
+    color:#FFFFFF;
+
+    border:1px solid #444;
+
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder{
+
+    color:#9CA3AF;
+
+}
+
+body.dark-mode input:focus,
+body.dark-mode textarea:focus,
+body.dark-mode select:focus{
+
+    border-color:#14B8A6;
+
+    box-shadow:0 0 10px rgba(20,184,166,.35);
+
+}
+
+/* ==========================================
+          LOGIN & REGISTER
+========================================== */
+
+body.dark-mode .login-box,
+body.dark-mode .register-box{
+
+    background:#232323;
+
+    color:#FFFFFF;
+
+    border:1px solid #343434;
+
+}
+
+body.dark-mode .login-box h2,
+body.dark-mode .register-box h1{
+
+    color:#FFFFFF;
+
+}
+
+body.dark-mode .login-box p,
+body.dark-mode .register-box p{
+
+    color:#CBD5E1;
+
+}
+
+/* ==========================================
+                FOOTER
+========================================== */
+
+body.dark-mode footer{
+
+    background:#181818;
+
+    color:#CBD5E1;
+
+    border-top:1px solid #2D2D2D;
+
+}
+
+body.dark-mode footer h3{
+
+    color:#FFFFFF;
+
+}
+
+body.dark-mode footer a{
+
+    color:#14B8A6;
+
+}
+
+body.dark-mode footer a:hover{
+
+    color:#5EEAD4;
+
+}
+
+/* ==========================================
+            API SECTION
+Keep Original Design
+========================================== */
+
+body.dark-mode .api-section{
+
+    background:inherit !important;
+
+}
+
+body.dark-mode .api-card{
+
+    background:#FFFFFF !important;
+
+    color:#0B1F4D !important;
+
+    border:none !important;
+
+}
+
+body.dark-mode #api-title{
+
+    color:#0B1F4D !important;
+
+}
+
+body.dark-mode #api-body{
+
+    color:#475569 !important;
+
+}
+
+/* ==========================================
+            LINKS
+========================================== */
+
+body.dark-mode a{
+
+    transition:.3s;
+
+}
+
+body.dark-mode a:hover{
+
+    color:#14B8A6;
+
+}
+
+/* ==========================================
+            SCROLLBAR
+========================================== */
+
+body.dark-mode::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+body.dark-mode::-webkit-scrollbar-track{
+
+    background:#1A1A1A;
+
+}
+
+body.dark-mode::-webkit-scrollbar-thumb{
+
+    background:#14B8A6;
+
+    border-radius:50px;
+
+}
+
+body.dark-mode::-webkit-scrollbar-thumb:hover{
+
+    background:#0F766E;
+
+}
+
+/* ==========================================
+            TEXT SELECTION
+========================================== */
+
+body.dark-mode *::selection{
+
+    background:#14B8A6;
+
+    color:#FFFFFF;
+
+}
+
+body.dark-mode .navbar{
+    background:#111827 !important;
+}
+
+body.dark-mode .nav-links a{
+    color:#14B8A6 !important;
+}
+
+body.dark-mode .nav-links a:hover{
+    color:#ffffff !important;
+}
+
+body.dark-mode .login-btn{
+    background:#14B8A6 !important;
+    color:#111827 !important;
+}
+
+/* ==========================================
+      CONTACT PAGE - INFO CARDS (DARK MODE)
+========================================== */
+
+body.dark-mode .contact-info{
+    background:transparent !important;
+}
+
+body.dark-mode .info-card{
+
+    background:#232323 !important;
+    color:#FFFFFF !important;
+
+    border:1px solid #343434;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.3s ease;
+}
+
+body.dark-mode .info-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#14B8A6;
+
+    box-shadow:0 18px 35px rgba(20,184,166,.18);
+}
+
+body.dark-mode .info-card h3{
+
+    color:#FFFFFF !important;
+}
+
+body.dark-mode .info-card p{
+
+    color:#FFFFFF !important;
+}
+
+body.dark-mode .info-card .icon{
+
+    color:#14B8A6 !important;
+    font-size:40px;
+}
+
+/* ==========================================
+        RESUME HUB - DARK MODE
+========================================== */
+
+/* Template Cards */
+body.dark-mode .template-card,
+body.dark-mode .check-item,
+body.dark-mode .mistake-card,
+body.dark-mode .ats-card,
+body.dark-mode .sample-card{
+
+    background:#121212 !important;
+
+    color:#FFFFFF !important;
+
+    border:1px solid #343434 !important;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.3s ease;
+}
+
+/* Headings */
+body.dark-mode .template-card h3,
+body.dark-mode .mistake-card h3,
+body.dark-mode .sample-card h3{
+
+    color:#FFFFFF !important;
+}
+
+/* Paragraphs */ 
+body.dark-mode .template-card p,
+body.dark-mode .mistake-card p,
+body.dark-mode .sample-card p{
+
+    color:#FFFFFF !important;
+}
+
+/* Links */
+body.dark-mode .template-card a,
+body.dark-mode .sample-card a{
+
+    color:#ffffff !important;
+
+    font-weight:600;
+}
+
+body.dark-mode .template-card a:hover,
+body.dark-mode .sample-card a:hover{
+
+    color:#14B8A6 !important;
+
+}
+/* Hover Effect */
+body.dark-mode .template-card:hover,
+body.dark-mode .mistake-card:hover,
+body.dark-mode .ats-card:hover,
+body.dark-mode .sample-card:hover,
+body.dark-mode .check-item:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#14B8A6 !important;
+
+    box-shadow:0 18px 35px rgba(20,184,166,.18);
+}
