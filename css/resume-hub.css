@@ -556,9 +556,9 @@ section h2{
 
 .cta-btn-secondary:hover{
 
-    background:#14B8A6;
+    background: #fff;
 
-    color:white;
+    color:#14B8A6;
 
 }
 
@@ -786,54 +786,5 @@ section h2{
     background:#14B8A6;
 
     color:white;
-
-}
-/* ==========================================
-      RESUME HUB HERO - DARK MODE
-========================================== */
-
-body.dark-mode .hero{
-
-    background:#121212 !important;
-
-    border:1px solid #343434 !important;
-
-    border-radius:20px;
-
-    box-shadow:0 10px 25px rgba(0,0,0,.35);
-
-}
-
-body.dark-mode .hero h1{
-
-    color:#FFFFFF !important;
-
-}
-
-body.dark-mode .hero p{
-
-    color:#FFFFFF !important;
-
-}
-
-body.dark-mode .hero-btn{
-
-    background:#14B8A6 !important;
-
-    color:#0B1F4D !important;
-
-    font-weight:600;
-
-    transition:.3s ease;
-
-}
-
-body.dark-mode .hero-btn:hover{
-
-    background:#0B1F4D !important;
-
-    color:#FFFFFF !important;
-
-    transform:translateY(-3px);
 
 }
